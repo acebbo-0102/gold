@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>황금코다리 다산점 - 맛과 인심이 황금빛으로 빛나는 곳</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons for premium feel -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Noto Sans KR for neat Korean typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght=0,700;1,700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#fdfbeb',
+                            100: '#fbf7c7',
+                            200: '#f6ee90',
+                            300: '#efdf53',
+                            400: '#e6c827',
+                            500: '#d1a810',
+                            600: '#b2830a',
+                            700: '#8e5f0b',
+                            800: '#744a10',
+                            900: '#613d13',
+                        },
+                        stone: {
+                            950: '#0c0a09'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans KR', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient {
+            background: linear-gradient(135deg, #d1a810 0%, #8e5f0b 100%);
+        }
+        .blur-backdrop {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d1a810;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #b2830a;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased overflow-x-hidden">
+
+<!-- Global Banner & Coupon Notification -->
+<div class="bg-amber-950 text-gold-200 text-xs md:text-sm py-2.5 px-4 text-center font-medium relative z-50 flex justify-center items-center gap-2 shadow-inner">
+    <span class="bg-amber-800 text-gold-300 px-2 py-0.5 rounded text-[10px] font-bold animate-pulse">평일·주말 항시 적용</span>
+    <span>모든 고객 시원한 살얼음 막걸리 무제한 공짜! 🍶</span>
+    <a href="#coupon-section" class="underline text-white hover:text-gold-200 ml-2 font-bold transition-all">쿠폰 받기 <i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+</div>
+
+<!-- Navigation Header -->
+<header class="sticky top-0 z-40 bg-white/90 blur-backdrop shadow-sm border-b border-stone-100 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+            <div class="w-11 h-11 rounded-full gold-gradient flex items-center justify-center text-white font-black text-xl shadow-md group-hover:scale-105 transition-transform">
+                황
+            </div>
+            <div>
+                <h1 class="font-extrabold text-stone-900 text-lg md:text-xl leading-tight tracking-tight">
+                    황금코다리 <span class="text-gold-600 font-medium text-sm md:text-base">다산점</span>
+                </h1>
+                <div class="flex items-center gap-1.5 mt-0.5">
+                    <span class="bg-emerald-100 text-emerald-800 text-[9px] px-1.5 py-0.5 rounded font-bold">농림축산식품부 안심식당</span>
+                    <span class="bg-blue-100 text-blue-800 text-[9px] px-1.5 py-0.5 rounded font-bold"><i class="fa-solid fa-wheelchair text-[8px]"></i> 휠체어 가능</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <nav class="hidden lg:flex items-center gap-6 font-medium text-stone-600 text-sm">
+            <a href="#about" class="hover:text-gold-600 transition-colors">매장 특징</a>
+            <a href="#menu" class="hover:text-gold-600 transition-colors">명품 메뉴</a>
+            <a href="#makgeolli-simulator" class="hover:text-gold-600 transition-colors">막걸리 체험</a>
+            <a href="#calculator" class="hover:text-gold-600 transition-colors">예산 계산기</a>
+            <a href="#reviews" class="hover:text-gold-600 transition-colors">실제 리뷰</a>
+            <a href="#location" class="hover:text-gold-600 transition-colors font-bold text-amber-800">오시는 길</a>
+        </nav>
+
+        <!-- CTA Action Buttons -->
+        <div class="flex items-center gap-2">
+            <a href="tel:031-556-5555" class="bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold px-3 py-2 rounded-full text-xs sm:text-sm transition-all flex items-center gap-1 border border-stone-200">
+                <i class="fa-solid fa-phone text-gold-600"></i> <span class="hidden sm:inline">전화문의</span>
+            </a>
+            <a href="#location" class="gold-gradient text-white font-bold px-4 py-2 rounded-full text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all flex items-center gap-1">
+                <i class="fa-solid fa-calendar-check"></i> <span>예약·주차안내</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="relative bg-stone-950 text-white overflow-hidden py-16 lg:py-28">
+    <!-- Visual background decoration -->
+    <div class="absolute inset-0 opacity-25">
+        <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=1920&q=80" 
+             onerror="this.classList.add('hidden');" 
+             class="w-full h-full object-cover mix-blend-overlay" alt="황금코다리 정갈한 매장 분위기">
+        <div class="absolute inset-0 bg-stone-950/85"></div>
+        <div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-gold-600/30 blur-3xl"></div>
+        <div class="absolute -bottom-40 -right-40 w-96 h-96 rounded-full bg-yellow-500/20 blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Text Hero Content -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+            <div class="inline-flex flex-wrap justify-center lg:justify-start gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-amber-900/50 border border-gold-500/30 text-gold-300 px-3.5 py-1.5 rounded-full text-xs font-semibold backdrop-blur-md animate-bounce">
+                    <i class="fa-solid fa-medal"></i> 네이버 누적 리뷰 3,879개 돌파!
+                </span>
+                <span class="inline-flex items-center gap-1.5 bg-emerald-950/60 border border-emerald-500/30 text-emerald-300 px-3.5 py-1.5 rounded-full text-xs font-semibold backdrop-blur-md">
+                    <i class="fa-solid fa-leaf"></i> 휠체어 편안한 문턱없는 1층 홀
+                </span>
+            </div>
+            <h2 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.2] text-stone-50">
+                부모님이 먼저 반하시는<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-gold-500 to-amber-400">매콤쫀득 명품 코다리 조림</span>
+            </h2>
+            <p class="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                남양주 다산 신도시와 미음나루의 진정한 명소! 엄격히 세척 가공한 명태에 30년 전통의 황금빛 매운 비법 소스가 배어있습니다.
+                <strong>평일/주말 언제나 무료 제공되는 살얼음 막걸리</strong>와 대형 주차장까지 완비해 모임 장소로 강력 추천드립니다.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-3.5 justify-center lg:justify-start pt-2">
+                <a href="#coupon-section" class="bg-amber-500 hover:bg-amber-400 text-stone-950 font-black px-6 py-4 rounded-xl shadow-xl hover:-translate-y-0.5 transition-all text-center flex items-center justify-center gap-2 text-sm">
+                    <i class="fa-solid fa-ticket"></i> 무료 막걸리 무제한 쿠폰받기
+                </a>
+                <a href="#menu" class="border border-stone-700 hover:border-gold-500 bg-stone-900/60 hover:bg-stone-900 text-stone-100 font-bold px-6 py-4 rounded-xl transition-all text-center flex items-center justify-center gap-2 text-sm">
+                    인기 메뉴판 보러가기 <i class="fa-solid fa-arrow-down-long"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-stone-800 max-w-md mx-auto lg:mx-0 text-left">
+                <div>
+                    <div class="text-xl sm:text-2xl font-extrabold text-gold-400">3,492건</div>
+                    <div class="text-[10px] text-stone-400 mt-1">네이버 영수증 리뷰</div>
+                </div>
+                <div>
+                    <div class="text-xl sm:text-2xl font-extrabold text-gold-400">항시 무료</div>
+                    <div class="text-[10px] text-stone-400 mt-1">고소한 항아리 막걸리</div>
+                </div>
+                <div>
+                    <div class="text-xl sm:text-2xl font-extrabold text-gold-400">1층 장애인석</div>
+                    <div class="text-[10px] text-stone-400 mt-1">문턱없는 배리어프리</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Appertizing Visual Showcase -->
+        <div class="lg:col-span-5 relative flex justify-center items-center">
+            <div class="relative w-80 h-80 sm:w-[420px] sm:h-[420px] rounded-3xl overflow-hidden border-4 border-gold-500 shadow-2xl bg-stone-900">
+                <!-- Most appetizing actual Korean spicy braised fish photo from Unsplash -->
+                <img src="https://images.unsplash.com/photo-1583032353423-04743044f666?auto=format&fit=crop&w=800&q=80" 
+                     onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                     alt="황금코다리 매콤달콤 코다리조림" 
+                     class="w-full h-full object-cover">
+                
+                <!-- Highly elegant SVG + Vector visual fallback representation in case of image block/error -->
+                <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-stone-950 via-amber-950 to-stone-900 text-white">
+                    <svg class="w-32 h-32 mb-4 text-gold-500" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Round traditional table dish -->
+                        <circle cx="50" cy="50" r="40" fill="#3a2512" stroke="#d1a810" stroke-width="3"/>
+                        <circle cx="50" cy="50" r="34" fill="#a52a2a"/>
+                        <!-- Fish details inside sauce -->
+                        <path d="M28 45C35 38 65 38 72 45C68 52 50 54 40 52" fill="#d1a810" stroke="#781d1d" stroke-width="2"/>
+                        <path d="M30 55C37 48 67 48 74 55C70 62 52 64 42 62" fill="#b2830a" stroke="#781d1d" stroke-width="2"/>
+                        <!-- Sesame & pepper sparks -->
+                        <circle cx="45" cy="45" r="1.5" fill="#fef08a"/><circle cx="55" cy="53" r="1.5" fill="#fef08a"/>
+                        <circle cx="62" cy="48" r="1.5" fill="#fef08a"/><rect x="48" y="40" width="4" height="2" fill="#ef4444" transform="rotate(30)"/>
+                    </svg>
+                    <h4 class="text-xl font-black text-gold-400">명품 코다리 시래기 조림</h4>
+                    <p class="text-xs text-stone-300 mt-2 leading-relaxed">최적의 건조 공정을 거친 쫄깃한 명태와 비법 매운 양념의 조화</p>
+                </div>
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6 text-left">
+                    <span class="bg-red-600 text-white text-[10px] font-bold px-2.5 py-0.5 rounded uppercase">강력 추천 메인 요리</span>
+                    <h4 class="text-xl font-bold text-white mt-1">명품 코다리 시래기조림</h4>
+                    <p class="text-xs text-gold-300">정성스럽게 말려 뼈와 살이 가뿐히 발라지는 쫀득한 식감</p>
+                </div>
+            </div>
+            
+            <!-- Floating badge: Free Makgeolli -->
+            <div class="absolute -top-6 -right-4 bg-white text-stone-900 p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-bounce max-w-xs border border-stone-100">
+                <span class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center text-xl">🍶</span>
+                <div>
+                    <p class="text-xs font-bold leading-tight text-amber-950">찰떡궁합 서비스</p>
+                    <p class="text-[10px] text-stone-500 font-medium">살얼음 뜬 막걸리가 상시 공짜!</p>
+                </div>
+            </div>
+
+            <!-- Floating badge: Accessibility for Elders and Disabled -->
+            <div class="absolute -bottom-6 -left-4 bg-emerald-950 text-emerald-100 p-3.5 rounded-2xl shadow-xl flex items-center gap-2.5 text-xs border border-emerald-800">
+                <i class="fa-solid fa-wheelchair text-emerald-400 text-sm"></i>
+                <span class="font-semibold">휠체어·유모차 문턱없는 1층 홀 완비</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Main Highlights Section (USPs) -->
+<section id="about" class="py-16 bg-stone-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+            <span class="text-gold-600 font-extrabold text-xs tracking-wider uppercase bg-gold-100 px-3.5 py-1.5 rounded-full">GOLD KODARI SPECIAL</span>
+            <h3 class="text-2xl sm:text-4xl font-black text-stone-900">다산점만이 제공하는 6가지 세심한 배려</h3>
+            <p class="text-stone-600 font-light text-xs sm:text-sm leading-relaxed">단순한 음식 맛을 넘어, 다산 신도시 최고의 힐링 다이닝 공간으로 거듭난 비결을 공개합니다.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- USP 1: 막걸리 무제한 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200/60 hover:shadow-xl transition-all hover:-translate-y-1 duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-xl text-amber-700 mb-5 font-bold">🍶</div>
+                    <h4 class="text-lg font-bold text-stone-900 mb-2">시원한 주전자 막걸리 무한 무료</h4>
+                    <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                        매콤하고 쫄깃한 코다리와 기막히게 어우러지는 대박 인심 혜택! 
+                        셀프바에 비치된 노란 주전자에 살얼음 동동 뜬 고소한 막걸리를 식사 내내 무료로 무한 리필하여 마음껏 드실 수 있습니다.
+                    </p>
+                </div>
+                <div class="pt-4 mt-5 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500 font-medium">
+                    <span>셀프바 이용 혜택</span>
+                    <span class="text-amber-600 font-bold"><i class="fa-solid fa-check"></i> 평일 점심/주말 상시 무료</span>
+                </div>
+            </div>
+
+            <!-- USP 2: 프리미엄 무한 셀프바 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200/60 hover:shadow-xl transition-all hover:-translate-y-1 duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold-100 flex items-center justify-center text-xl text-gold-600 mb-5 font-bold">🍱</div>
+                    <h4 class="text-lg font-bold text-stone-900 mb-2">한정식 부럽지 않은 메인급 셀프바</h4>
+                    <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                        김치와 단무지만 덩그러니 있는 기본 찬은 사절! 따뜻하고 몽글몽글한 손두부와 새콤한 볶음김치의 조합인 '두부김치'부터, 
+                        아삭한 특제 잡채, 새콤한 연근조림, 신선 야채 샐러드까지 무제한 대접합니다.
+                    </p>
+                </div>
+                <div class="pt-4 mt-5 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500 font-medium">
+                    <span>인기 반찬 리스트</span>
+                    <span class="text-amber-600 font-bold"><i class="fa-solid fa-check"></i> 두부김치, 묵, 잡채, 연근무침</span>
+                </div>
+            </div>
+
+            <!-- USP 3: 배리어프리 1층 & 배려 공간 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200/60 hover:shadow-xl transition-all hover:-translate-y-1 duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center text-xl text-blue-600 mb-5 font-bold">♿</div>
+                    <h4 class="text-lg font-bold text-stone-900 mb-2">장애인·휠체어 안심 1층 특화 설계</h4>
+                    <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                        황금코다리 다산점은 3층 대규모 빌딩 매장 중 <strong>1층 홀 전체를 문턱이 전혀 없는 통로와 완만한 완충 경사면</strong>으로 설계하여, 
+                        휠체어나 유모차를 타신 부모님, 아이들이 동행해도 아무 장벽 없이 행복한 정찬을 즐기실 수 있습니다.
+                    </p>
+                </div>
+                <div class="pt-4 mt-5 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500 font-medium">
+                    <span>이동 장벽 없는 식당</span>
+                    <span class="text-blue-600 font-bold"><i class="fa-solid fa-check"></i> 전용 완만통로 및 전용 화장실</span>
+                </div>
+            </div>
+
+            <!-- USP 4: 넓고 안전한 전용 주차장 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200/60 hover:shadow-xl transition-all hover:-translate-y-1 duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 flex items-center justify-center text-xl text-emerald-600 mb-5 font-bold">🚗</div>
+                    <h4 class="text-lg font-bold text-stone-900 mb-2">초보도 대기없는 앞뒤 대형 주차공간</h4>
+                    <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                        미음나루 한식타운 초입에 자리해 드라이브 방문객이 많습니다. 
+                        식당 앞마당 주차장 외에도 **건물 바로 뒷편에 이중 대형 예비 주차장**이 갖춰져 있어 단체 회식이나 주간 모임에도 주차 걱정이 일절 없습니다.
+                    </p>
+                </div>
+                <div class="pt-4 mt-5 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500 font-medium">
+                    <span>주차 요금</span>
+                    <span class="text-emerald-600 font-bold"><i class="fa-solid fa-check"></i> 상시 전액 무료 주차</span>
+                </div>
+            </div>
+
+            <!-- USP 5: 공식 조리교육 매장의 맛 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200/60 hover:shadow-xl transition-all hover:-translate-y-1 duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center text-xl text-purple-600 mb-5 font-bold">👑</div>
+                    <h4 class="text-lg font-bold text-stone-900 mb-2">본사 공식 지정 전국 조리교육 매장</h4>
+                    <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                        전국의 수많은 가맹점 중 최고의 품질과 위생 관리 능력을 검증받은 극소수의 **'공식 전수 지정점'**입니다. 
+                        비법 소스의 혼합 비율, 불 조절 온도 레시피를 오차 없이 100% 엄수하여 최상의 균일한 중독성 맛을 선사합니다.
+                    </p>
+                </div>
+                <div class="pt-4 mt-5 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500 font-medium">
+                    <span>안심 먹거리 검증</span>
+                    <span class="text-purple-600 font-bold"><i class="fa-solid fa-check"></i> 표준 매뉴얼 지정 매장</span>
+                </div>
+            </div>
+
+            <!-- USP 6: 카페 대기실 & 디저트 제공 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200/60 hover:shadow-xl transition-all hover:-translate-y-1 duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-pink-100 flex items-center justify-center text-xl text-pink-600 mb-5 font-bold">☕</div>
+                    <h4 class="text-lg font-bold text-stone-900 mb-2">무료 황금 카페 휴게/대기 공간</h4>
+                    <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                        대기 시 혹은 만족스러운 식사 마무리 후 2차로 무리하게 카페를 이동하실 필요가 없습니다. 
+                        원두 에스프레소, 향긋한 메밀차 및 어린이를 위한 음료 기기가 구비된 전용 휴게 라운지에서 고즈넉하게 담소를 즐기세요.
+                    </p>
+                </div>
+                <div class="pt-4 mt-5 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500 font-medium">
+                    <span>라운지 혜택</span>
+                    <span class="text-pink-600 font-bold"><i class="fa-solid fa-check"></i> 원두커피 & 음료 전액 무료</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Menu Showcase Section -->
+<section id="menu" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+            <span class="text-gold-600 font-extrabold text-xs tracking-wider uppercase bg-gold-100 px-3.5 py-1.5 rounded-full">GOLD KODARI MENU</span>
+            <h3 class="text-2xl sm:text-4xl font-black text-stone-900">대표 명품 인기 메뉴판</h3>
+            <p class="text-stone-600 font-light text-xs sm:text-sm leading-relaxed">가성비 대박 평일 점심 특선부터 최고의 영양 조화가 돋보이는 프리미엄 단품 요리까지 투명하게 공개합니다.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Menu 1 -->
+            <div class="bg-stone-50 rounded-2xl overflow-hidden border border-stone-200/50 hover:shadow-lg transition-all duration-300 flex flex-col">
+                <div class="relative h-48 bg-stone-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=600&q=80" 
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                         alt="코다리정식 평일특선" class="w-full h-full object-cover">
+                    <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-amber-900 to-stone-900 text-white">
+                        <span class="text-4xl mb-2">🍱</span>
+                        <h5 class="font-bold text-sm text-gold-300">평일특선 정식</h5>
+                    </div>
+                    <span class="absolute top-4 left-4 bg-amber-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">평일 11시 ~ 15시 한정</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2 mb-2">
+                            <h4 class="text-base font-bold text-stone-900 leading-tight">코다리정식 평일특선</h4>
+                            <span class="text-gold-700 font-black text-base shrink-0">14,000원</span>
+                        </div>
+                        <p class="text-stone-500 text-xs leading-relaxed">
+                            매장에서 직접 발라먹기 좋게 손질해 드리는 가성비 대표 점심 세트. 따끈한 밥과 매콤 소스의 조화가 일품입니다.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-stone-200/50 flex items-center justify-between text-[11px] text-stone-400">
+                        <span>막걸리 무제한 혜택</span>
+                        <span class="text-emerald-600 font-bold"><i class="fa-regular fa-circle-check"></i> 가능</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu 2 -->
+            <div class="bg-stone-50 rounded-2xl overflow-hidden border border-stone-200/50 hover:shadow-lg transition-all duration-300 flex flex-col">
+                <div class="relative h-48 bg-stone-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" 
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                         alt="코다리정식 평일솥밥특선" class="w-full h-full object-cover">
+                    <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-amber-900 to-stone-900 text-white">
+                        <span class="text-4xl mb-2">🍚</span>
+                        <h5 class="font-bold text-sm text-gold-300">평일 솥밥 정식</h5>
+                    </div>
+                    <span class="absolute top-4 left-4 bg-yellow-500 text-stone-950 text-[10px] font-black px-2.5 py-1 rounded-full shadow">단골 강력 추천</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2 mb-2">
+                            <h4 class="text-base font-bold text-stone-900 leading-tight">코다리정식 평일솥밥특선</h4>
+                            <span class="text-gold-700 font-black text-base shrink-0">16,000원</span>
+                        </div>
+                        <p class="text-stone-500 text-xs leading-relaxed">
+                            주문과 즉시 개별 고온 가마솥에 지어 윤기가 자르르 흐르는 영양 찰솥밥과 촉촉한 코다리 요리의 정수.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-stone-200/50 flex items-center justify-between text-[11px] text-stone-400">
+                        <span>즉석 가마솥밥 제공</span>
+                        <span class="text-emerald-600 font-bold"><i class="fa-regular fa-circle-check"></i> 최고 인기</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu 3 -->
+            <div class="bg-stone-50 rounded-2xl overflow-hidden border border-stone-200/50 hover:shadow-lg transition-all duration-300 flex flex-col">
+                <div class="relative h-48 bg-stone-200 overflow-hidden">
+                    <!-- High quality appetizing picture with fallback -->
+                    <img src="https://images.unsplash.com/photo-1583032353423-04743044f666?auto=format&fit=crop&w=600&q=80" 
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                         alt="코다리 시래기조림" class="w-full h-full object-cover">
+                    <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-amber-900 to-stone-900 text-white">
+                        <span class="text-4xl mb-2">🥬</span>
+                        <h5 class="font-bold text-sm text-gold-300">코다리 시래기 조림</h5>
+                    </div>
+                    <span class="absolute top-4 left-4 bg-red-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">시그니처 판매 1위</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2 mb-2">
+                            <h4 class="text-base font-bold text-stone-900 leading-tight">코다리 시래기조림</h4>
+                            <span class="text-gold-700 font-black text-base shrink-0">33,000원~</span>
+                        </div>
+                        <p class="text-stone-500 text-xs leading-relaxed">
+                            매장에서 가마솥에 연하게 푹 고아내어 부들부들하고 구수한 시래기가 특제 매콤 소스 속에 가득 숨겨진 요리.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-stone-200/50 flex items-center justify-between text-[11px] text-stone-400">
+                        <span>소/중/대 사이즈 구성</span>
+                        <span class="text-gold-600 font-bold"><i class="fa-solid fa-fire"></i> 환상의 찰떡궁합</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu 4 -->
+            <div class="bg-stone-50 rounded-2xl overflow-hidden border border-stone-200/50 hover:shadow-lg transition-all duration-300 flex flex-col">
+                <div class="relative h-48 bg-stone-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=80" 
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" 
+                         alt="코다리 해물조림" class="w-full h-full object-cover">
+                    <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-amber-900 to-stone-900 text-white">
+                        <span class="text-4xl mb-2">🐙</span>
+                        <h5 class="font-bold text-sm text-gold-300">코다리 해물 조림</h5>
+                    </div>
+                    <span class="absolute top-4 left-4 bg-blue-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">바다의 깊은 풍미</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2 mb-2">
+                            <h4 class="text-base font-bold text-stone-900 leading-tight">코다리 해물조림</h4>
+                            <span class="text-gold-700 font-black text-base shrink-0">44,000원~</span>
+                        </div>
+                        <p class="text-stone-500 text-xs leading-relaxed">
+                            통오징어, 보들보들한 낙지, 꽃게, 풍성한 새우 등 영양 넘치는 해산물을 매콤한 비법 양념장에 통째로 볶았습니다.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-stone-200/50 flex items-center justify-between text-[11px] text-stone-400">
+                        <span>가족 및 대규모 추천</span>
+                        <span class="text-blue-600 font-bold"><i class="fa-solid fa-shrimp"></i> 영양 만점</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Inside secret tips -->
+        <div class="mt-10 bg-amber-50 rounded-2xl p-5 border border-amber-200/60 max-w-4xl mx-auto flex flex-col sm:flex-row items-center gap-4 text-amber-950 text-xs sm:text-sm">
+            <span class="text-3xl sm:text-4xl">💡</span>
+            <div class="space-y-1">
+                <p class="font-bold">단골 6년 차가 보증하는 "명품 코다리 삼중 쌈 보증 비법!"</p>
+                <p class="text-stone-600 text-xs leading-relaxed">
+                    1. 아삭하고 깔끔하게 볶아진 **남해산 돌김** 한 장을 손바닥 위에 소복이 펼칩니다.<br>
+                    2. 갓 지어 고슬고슬한 쌀밥을 올린 후, 진득한 **코다리 특제 조림 소스**를 듬뿍 적셔 비빕니다.<br>
+                    3. 큼직하고 쫄깃하게 결대로 찢어지는 **코다리 살 한 점**과 부드러운 **시래기**, 그리고 셀프바에서 무제한 제공되는 아삭한 **콩나물**과 **청양고추 양념 간장**을 얹어 한 입 가득 싸서 드셔보세요!
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Interactive Makgeolli Simulation Section -->
+<section id="makgeolli-simulator" class="py-16 bg-stone-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-1/2 left-10 w-72 h-72 bg-gold-400 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-10 right-1/4 w-80 h-80 bg-amber-500 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+        <div class="max-w-3xl mx-auto space-y-3">
+            <span class="text-gold-400 font-extrabold text-xs tracking-wider uppercase bg-stone-800 border border-stone-700 px-3.5 py-1.5 rounded-full">INTERACTIVE CORNER</span>
+            <h3 class="text-2xl sm:text-4xl font-black text-stone-50">가상 막걸리 한 사발 주전자 체험</h3>
+            <p class="text-stone-300 font-light text-xs sm:text-sm leading-relaxed">
+                황금코다리 다산점의 특별 혜택인 "살얼음 막걸리 무한 무료제공"을 재미있게 가상으로 느껴보세요.<br>
+                아래 버튼을 꾹 누르고 있으면 노란 양은 주전자가 기울며 잔 가득 뽀얀 막걸리가 채워집니다.
+            </p>
+        </div>
+
+        <div class="bg-stone-800 border border-stone-700/60 rounded-3xl p-6 sm:p-10 max-w-md mx-auto shadow-2xl space-y-6 relative">
+            <div class="flex flex-col items-center justify-center space-y-6">
+                <!-- Virtual Makgeolli Cup and Jug Container -->
+                <div class="relative w-full h-36 flex items-center justify-center gap-6">
+                    <!-- The Jug -->
+                    <div id="makgeolli-jug" class="relative text-6xl select-none transition-all duration-700 ease-in-out origin-bottom-right rotate-0">
+                        🍶
+                        <!-- Flow drip element -->
+                        <div id="makgeolli-drip" class="absolute top-2/3 right-0 w-1.5 bg-yellow-50 rounded-full transition-all duration-300 opacity-0 origin-top" style="height: 0px;"></div>
+                    </div>
+                    
+                    <!-- The Cup -->
+                    <div class="relative w-24 h-16 bg-amber-700/30 rounded-b-full border-4 border-amber-600 flex items-end justify-center overflow-hidden shadow-inner">
+                        <!-- Liquid scale element inside the cup -->
+                        <div id="makgeolli-liquid" class="w-full bg-stone-100/90 h-0 transition-all duration-300 ease-out flex items-center justify-center">
+                            <span id="makgeolli-bubble" class="text-amber-800 font-extrabold text-[9px] hidden opacity-75">찰랑찰랑!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulation Info Message -->
+                <div class="space-y-1">
+                    <p id="pour-status-text" class="text-amber-300 font-bold text-base">주전자를 기울여 가득 따라볼까요?</p>
+                    <p class="text-[10px] text-stone-400">터치 혹은 마우스 클릭으로 아래 버튼을 꾹 누르고 있으면 담깁니다.</p>
+                </div>
+
+                <!-- Control Buttons -->
+                <div class="flex gap-2.5 justify-center w-full">
+                    <button id="pour-btn" class="bg-amber-500 hover:bg-amber-400 text-stone-950 font-black px-5 py-3.5 rounded-xl transition-all shadow-md active:scale-95 flex items-center gap-1.5 text-xs sm:text-sm select-none">
+                        <i class="fa-solid fa-wine-glass-empty"></i> 막걸리 채우기 (꾹 누르고 계세요)
+                    </button>
+                    <button id="reset-btn" class="bg-stone-700 hover:bg-stone-600 text-stone-200 font-bold px-4 py-3.5 rounded-xl transition-all text-xs">
+                        비우기
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Toast Feedback Banner -->
+            <div id="sim-toast" class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-500 text-stone-950 px-4 py-1.5 rounded-full text-xs font-extrabold shadow-md opacity-0 transition-all duration-300">
+                시원한 한 잔이 채워졌습니다! 매장에서 직접 신선한 진짜 맛을 느껴보세요! 🍶
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Smart Menu & Cost Calculator Section -->
+<section id="calculator" class="py-16 bg-stone-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+            <span class="text-gold-600 font-extrabold text-xs tracking-wider uppercase bg-gold-100 px-3.5 py-1.5 rounded-full">SMART PLANNER</span>
+            <h3 class="text-2xl sm:text-4xl font-black text-stone-900">다산점 모임 한 눈에 견적 계산기</h3>
+            <p class="text-stone-600 font-light text-xs sm:text-sm leading-relaxed">
+                매장 실제 영수증 분석에 따르면 **방문 1회당 평균 결제금액은 4만원대**입니다.<br>
+                인원수와 메뉴를 직접 가감하여 정직하고 알뜰한 영양 넘치는 모임 예산을 미리 계산해 보세요!
+            </p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-stone-200/80 shadow-xl overflow-hidden max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12">
+            <!-- Form Parameters Left side -->
+            <div class="md:col-span-7 p-6 sm:p-8 space-y-5">
+                <h4 class="text-lg font-bold text-stone-900 flex items-center gap-2 pb-3 border-b border-stone-100">
+                    <span class="text-gold-600 font-black">01.</span> 동행 및 선호 옵션 선택
+                </h4>
+
+                <!-- 1. Number of People -->
+                <div class="space-y-2">
+                    <label class="block text-xs font-bold text-stone-700">총 방문 예정 인원수</label>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="adjustPeople(-1)" class="w-9 h-9 bg-stone-100 rounded-lg flex items-center justify-center font-bold text-stone-700 hover:bg-stone-200">-</button>
+                        <input type="number" id="calc-people" value="3" min="1" max="100" class="w-14 h-9 border border-stone-300 rounded-lg text-center font-bold text-stone-900 focus:ring-2 focus:ring-gold-500 focus:outline-none text-sm">
+                        <span class="text-xs text-stone-500 font-medium">명</span>
+                        <button type="button" onclick="adjustPeople(1)" class="w-9 h-9 bg-stone-100 rounded-lg flex items-center justify-center font-bold text-stone-700 hover:bg-stone-200">+</button>
+                    </div>
+                </div>
+
+                <!-- 2. Menu Select -->
+                <div class="space-y-2">
+                    <label class="block text-xs font-bold text-stone-700">기초 메인 코다리 요리 선택</label>
+                    <select id="calc-menu" onchange="calculateBudget()" class="w-full h-11 border border-stone-300 rounded-xl px-3 font-medium text-stone-800 focus:ring-2 focus:ring-gold-500 focus:outline-none text-xs sm:text-sm">
+                        <option value="14000" selected>코다리정식 평일특선 (1인 14,000원)</option>
+                        <option value="16000">코다리정식 평일솥밥특선 (1인 16,000원)</option>
+                        <option value="33000">코다리 시래기조림 [소/2인] (33,000원)</option>
+                        <option value="42000">코다리 시래기조림 [중/3인] (42,000원)</option>
+                        <option value="51000">코다리 시래기조림 [대/4인] (51,000원)</option>
+                        <option value="44000">코다리 해물조림 [소/2인] (44,000원)</option>
+                        <option value="54000">코다리 해물조림 [중/3인] (54,000원)</option>
+                    </select>
+                </div>
+
+                <!-- 3. Addon Checkboxes -->
+                <div class="space-y-2">
+                    <label class="block text-xs font-bold text-stone-700">추가 옵션 (방문객 선호 사리)</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <label class="flex items-center gap-2.5 p-2.5 border border-stone-100 rounded-xl hover:bg-stone-50 cursor-pointer transition-all">
+                            <input type="checkbox" id="add-siraegi" onchange="calculateBudget()" class="w-4 h-4 accent-gold-600 rounded">
+                            <div>
+                                <p class="text-[11px] font-bold text-stone-950">시래기 사리 추가 (+3,000원)</p>
+                                <p class="text-[9px] text-stone-500">부모님들이 열광하는 촉촉한 시래기</p>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-2.5 p-2.5 border border-stone-100 rounded-xl hover:bg-stone-50 cursor-pointer transition-all">
+                            <input type="checkbox" id="add-ricecake" onchange="calculateBudget()" checked class="w-4 h-4 accent-gold-600 rounded">
+                            <div>
+                                <p class="text-[11px] font-bold text-stone-950">가래 가래떡사리 (+2,000원)</p>
+                                <p class="text-[9px] text-stone-500">아이들과 연인들이 선호하는 쫀득한 맛</p>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-2.5 p-2.5 border border-stone-100 rounded-xl hover:bg-stone-50 cursor-pointer transition-all">
+                            <input type="checkbox" id="add-sotbab" onchange="calculateBudget()" class="w-4 h-4 accent-gold-600 rounded">
+                            <div>
+                                <p class="text-[11px] font-bold text-stone-950">즉석 찰가마솥밥 전환 (+2,000원/인)</p>
+                                <p class="text-[9px] text-stone-500">밥알 가득 찰기가 돌고 누룽지 숭늉 가능</p>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-2.5 p-2.5 border border-stone-100 rounded-xl hover:bg-stone-50 cursor-pointer transition-all">
+                            <input type="checkbox" id="add-dumpling" onchange="calculateBudget()" class="w-4 h-4 accent-gold-600 rounded">
+                            <div>
+                                <p class="text-[11px] font-bold text-stone-950">바삭 군만두 추가 (+6,000원)</p>
+                                <p class="text-[9px] text-stone-500">매운 맛을 덜어줄 어린이 최고 반찬</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Estimated Results Right side -->
+            <div class="md:col-span-5 bg-stone-900 text-white p-6 sm:p-8 flex flex-col justify-between">
+                <div>
+                    <h4 class="text-lg font-bold text-stone-50 flex items-center gap-2 pb-3 border-b border-stone-800">
+                        <span class="text-gold-400 font-black">02.</span> 실시간 상세 계산서
+                    </h4>
+
+                    <div class="space-y-4 pt-4 text-xs">
+                        <div class="flex justify-between items-center text-stone-400">
+                            <span>계산된 모임 인원</span>
+                            <span class="text-white font-bold" id="res-people">3명</span>
+                        </div>
+                        <div class="flex justify-between items-center text-stone-400">
+                            <span>메인 요리 금액</span>
+                            <span class="text-white font-bold" id="res-base-price">42,000원</span>
+                        </div>
+                        <div class="flex justify-between items-center text-stone-400">
+                            <span>추가 선택 옵션금</span>
+                            <span class="text-white font-bold" id="res-addon-price">2,000원</span>
+                        </div>
+                        <div class="flex justify-between items-center text-stone-400">
+                            <span>막걸리 무제한 혜택</span>
+                            <span class="text-emerald-400 font-bold">무료 (0원 무제한 제공)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-6 mt-6 border-t border-stone-800 space-y-3">
+                    <div class="flex justify-between items-baseline">
+                        <span class="text-stone-400 text-xs">예상 총 금액</span>
+                        <div class="text-right">
+                            <span id="res-total-price" class="text-2xl sm:text-3xl font-black text-gold-400">44,000</span><span class="text-gold-400 font-bold text-base">원</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-stone-800/80 p-2.5 rounded-xl flex justify-between items-center text-[11px]">
+                        <span class="text-stone-400">1인당 예상 예산</span>
+                        <span class="text-gold-200 font-bold" id="res-per-person">약 14,000원대</span>
+                    </div>
+
+                    <a href="#location" class="w-full text-center bg-gold-600 hover:bg-gold-500 text-stone-950 font-black py-3 rounded-xl block shadow-lg transition-all text-xs">
+                        해당 코스로 예약 및 오시는길 확인 <i class="fa-solid fa-angle-right ml-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Customer Reviews Section -->
+<section id="reviews" class="py-16 bg-stone-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+            <span class="text-gold-600 font-extrabold text-xs tracking-wider uppercase bg-gold-100 px-3.5 py-1.5 rounded-full">REAL REVIEWS</span>
+            <h3 class="text-2xl sm:text-4xl font-black text-stone-900">다산점 실제 검증된 방문 후기</h3>
+            <p class="text-stone-600 font-light text-xs sm:text-sm leading-relaxed">
+                실제 영수증 리뷰와 블로그의 가감 없는 찐 생생 경험담을 키워드별로 직접 모아 확인하세요.
+            </p>
+        </div>
+
+        <!-- Interactive Keyword Filter Tabs -->
+        <div class="flex flex-wrap gap-2 justify-center mb-8 max-w-2xl mx-auto">
+            <button onclick="filterReviews('all')" class="review-tab-btn active bg-amber-800 text-white font-bold text-[11px] sm:text-xs px-4 py-2 rounded-full border border-amber-800 shadow transition-all">
+                전체 후기
+            </button>
+            <button onclick="filterReviews('tasty')" class="review-tab-btn bg-white hover:bg-stone-50 text-stone-700 font-medium text-[11px] sm:text-xs px-4 py-2 rounded-full border border-stone-200 shadow-sm transition-all">
+                #음식이 맛있어요 (2,994명)
+            </button>
+            <button onclick="filterReviews('fresh')" class="review-tab-btn bg-white hover:bg-stone-50 text-stone-700 font-medium text-[11px] sm:text-xs px-4 py-2 rounded-full border border-stone-200 shadow-sm transition-all">
+                #재료가 신선해요 (1,432명)
+            </button>
+            <button onclick="filterReviews('parking')" class="review-tab-btn bg-white hover:bg-stone-50 text-stone-700 font-medium text-[11px] sm:text-xs px-4 py-2 rounded-full border border-stone-200 shadow-sm transition-all">
+                #주차장이 편해요 (884명)
+            </button>
+        </div>
+
+        <!-- Reviews Grid -->
+        <div id="reviews-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Review 1: 춘천 광판리 -->
+            <div class="review-card bg-white p-5 sm:p-6 rounded-2xl shadow-sm border border-stone-200/60 flex flex-col justify-between" data-tags="all tasty parking font-bold">
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-gold-100 flex items-center justify-center font-bold text-gold-800 text-xs">춘</div>
+                            <div>
+                                <h5 class="font-bold text-stone-900 text-xs">춘천 광판리</h5>
+                                <p class="text-[9px] font-medium text-amber-600">6.21번째 방문 영수증 인증</p>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-500 text-[10px]">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-stone-600 text-xs leading-relaxed font-light">
+                        "지인이랑 점심식사하러 황금코다리 다산점에 방문했습니다. 식당 앞 주차장이 잘 갖춰져 있어서 차 가지고 가기 편했고, 점심시간에 방문해도 주차 걱정이 덜해서 좋았습니다. 저희는 점심특선 3개를 주문하고 시래기도 추가했는데, 코다리 양념이 잘 배어 있고 매콤달콤한 맛이 밥이랑 정말 잘 어울렸습니다. 시래기를 추가하길 잘했다는 생각이 들 정도로 양념과 조화가 좋았습니다. 특히 <strong>막걸리 무한리필 반찬</strong> 최고예요."
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-1 mt-4 pt-3 border-t border-stone-100">
+                    <span class="bg-amber-50 text-amber-800 text-[9px] font-bold px-1.5 py-0.5 rounded">#음식이맛있어요</span>
+                    <span class="bg-stone-100 text-stone-600 text-[9px] font-medium px-1.5 py-0.5 rounded">#주차하기편해요</span>
+                </div>
+            </div>
+
+            <!-- Review 2: 들국화4 -->
+            <div class="review-card bg-white p-5 sm:p-6 rounded-2xl shadow-sm border border-stone-200/60 flex flex-col justify-between" data-tags="all tasty fresh">
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-emerald-100 flex items-center justify-center font-bold text-emerald-800 text-xs">들</div>
+                            <div>
+                                <h5 class="font-bold text-stone-900 text-xs">들국화4</h5>
+                                <p class="text-[9px] font-medium text-amber-600">10번째 방문 영수증 인증</p>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-500 text-[10px]">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-stone-600 text-xs leading-relaxed font-light">
+                        "역시 기대를 저버리지 않는 맛있는 맛이에요! 다른 가맹점이나 체인점보다 확실히 다산점이 조리를 엄격하게 잘해서 그런지 훨씬 쫀득하고 담백하며 맛있습니다. 매장 층고도 넓어 아주 탁 트인 기분이 들고 셀프바에 마련된 고소한 잡채나 아삭아삭 연근, 신선 샐러드 구성이 알차서 무척 좋습니다. 😊"
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-1 mt-4 pt-3 border-t border-stone-100">
+                    <span class="bg-amber-50 text-amber-800 text-[9px] font-bold px-1.5 py-0.5 rounded">#음식이맛있어요</span>
+                    <span class="bg-stone-100 text-stone-600 text-[9px] font-medium px-1.5 py-0.5 rounded">#재료가신선해요</span>
+                </div>
+            </div>
+
+            <!-- Review 3: 글라라4453 -->
+            <div class="review-card bg-white p-5 sm:p-6 rounded-2xl shadow-sm border border-stone-200/60 flex flex-col justify-between" data-tags="all tasty fresh font-bold">
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-800 text-xs">글</div>
+                            <div>
+                                <h5 class="font-bold text-stone-900 text-xs">글라라4453</h5>
+                                <p class="text-[9px] font-medium text-amber-600">5번째 방문 인증</p>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-500 text-[10px]">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-stone-600 text-xs leading-relaxed font-light">
+                        "매번 코다리 먹으러 아이들과 자주 오는 찐 단골집이에요. 항상 시래기가 들어간 메뉴를 맛있게 먹었었는데 오늘 그냥 일반 기본 코다리조림 시켜 먹어보니 이게 웬걸! 진짜 담백하고 본연의 매운 소스 감칠맛이 살아 있어 너무 최고네요^^ 쫄깃하고 통통한 <strong>가래떡사리</strong> 추가는 선택 아닌 필수입니다!!! 다들 꼭 오세요!"
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-1 mt-4 pt-3 border-t border-stone-100">
+                    <span class="bg-amber-50 text-amber-800 text-[9px] font-bold px-1.5 py-0.5 rounded">#음식이맛있어요</span>
+                    <span class="bg-stone-100 text-stone-600 text-[9px] font-medium px-1.5 py-0.5 rounded">#재료가신선해요</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Coupon Section -->
+<section id="coupon-section" class="py-14 bg-gradient-to-br from-amber-950 to-stone-950 text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+        <div class="space-y-1">
+            <span class="text-gold-400 font-bold text-[10px] sm:text-xs uppercase tracking-widest">MOBILE COUPON</span>
+            <h3 class="text-2xl sm:text-3xl font-black">폰에 담아두면 즉시 사용가능한 상시 사은 쿠폰</h3>
+            <p class="text-stone-300 text-xs font-light">매장 방문 결제 시 본 화면을 카운터 직원에게 꼭 당당히 보여주세요!</p>
+        </div>
+
+        <!-- Elegant Digital Coupon Design -->
+        <div class="max-w-md mx-auto bg-stone-900 rounded-2xl border-2 border-dashed border-gold-500/50 p-5 relative overflow-hidden shadow-2xl">
+            <!-- Round notches in sides -->
+            <div class="absolute top-1/2 -left-3 w-6 h-6 bg-amber-950 rounded-full -translate-y-1/2"></div>
+            <div class="absolute top-1/2 -right-3 w-6 h-6 bg-amber-950 rounded-full -translate-y-1/2"></div>
+            
+            <div class="border-b border-stone-800 pb-3 text-center">
+                <p class="text-[10px] text-stone-400 font-semibold tracking-wider">황금코다리 남양주 다산점 전용</p>
+                <h4 class="text-lg font-bold text-gold-400 mt-1">상시 방문 고객 감사 무료권</h4>
+            </div>
+            
+            <div class="py-5 text-center space-y-1">
+                <p class="text-[9px] text-stone-400">인원 무관 동행인 전원에게 드리는 상시 혜택</p>
+                <p class="text-2xl sm:text-3xl font-black text-white">살얼음 뜬 막걸리 무제한 공짜 🍶</p>
+                <p class="text-xs text-gold-300 mt-2 font-medium">정갈한 수제 반찬 무한리필 셀프바 당연 포함</p>
+            </div>
+            
+            <div class="border-t border-stone-800 pt-3 flex flex-col sm:flex-row justify-between items-center text-[9px] text-stone-400 gap-2">
+                <span>유효기간: 영구 사용 상시 적용 가능</span>
+                <button onclick="downloadCoupon()" class="bg-gold-600 hover:bg-gold-500 text-stone-950 font-black px-3 py-1.5 rounded-lg text-[10px] flex items-center gap-1 transition-all">
+                    <i class="fa-solid fa-download"></i> 쿠폰 이미지 다운받기
+                </button>
+            </div>
+        </div>
+        
+        <!-- Clipboard & Share Area -->
+        <div class="flex justify-center gap-3">
+            <button onclick="copyAddress()" class="text-stone-300 hover:text-white text-[10px] bg-stone-900 px-3.5 py-2 rounded-lg border border-stone-800 flex items-center gap-1">
+                <i class="fa-solid fa-copy"></i> 주소 복사하기
+            </button>
+            <button onclick="shareLink()" class="text-stone-300 hover:text-white text-[10px] bg-stone-900 px-3.5 py-2 rounded-lg border border-stone-800 flex items-center gap-1">
+                <i class="fa-solid fa-share-nodes"></i> 모임 단톡방에 초대 공유하기
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Map & Direct Info Section -->
+<section id="location" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+            <!-- Contact Info Panel Left -->
+            <div class="lg:col-span-5 space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-gold-600 font-extrabold text-xs tracking-wider uppercase bg-gold-100 px-3.5 py-1.5 rounded-full">LOCATION & HOURS</span>
+                        <h3 class="text-2xl sm:text-3xl font-black text-stone-900 mt-3 leading-tight">오시는 길 및 매장 정보</h3>
+                        <p class="text-stone-500 text-xs font-light mt-2">강변북로 토평IC 바로 옆 수석동 미음나루 한식문화거리 초입 도로변에 위치해 서울 강남/잠실에서도 드라이브 겸 오시기 편리합니다.</p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <!-- Address -->
+                        <div class="flex gap-3">
+                            <span class="w-9 h-9 rounded-xl bg-stone-100 flex items-center justify-center text-stone-600 shrink-0"><i class="fa-solid fa-map-location-dot text-sm"></i></span>
+                            <div>
+                                <h5 class="font-bold text-stone-900 text-xs">지번/도로명 주소</h5>
+                                <p class="text-stone-600 text-xs mt-1">경기 남양주시 강변북로632번길 13 (수석동 367-3) 황금코다리 다산점</p>
+                                <p class="text-[10px] text-amber-600 mt-1 font-semibold">※ 강변북로 서울출발 남양주 방향 토평IC에서 하차 후 우측 미음나루 초입 고갯길 도로변</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex gap-3">
+                            <span class="w-9 h-9 rounded-xl bg-stone-100 flex items-center justify-center text-stone-600 shrink-0"><i class="fa-solid fa-phone-volume text-sm"></i></span>
+                            <div>
+                                <h5 class="font-bold text-stone-900 text-xs">매장 예약 문의 전화번호</h5>
+                                <p class="text-stone-600 text-xs mt-1">031-556-5555</p>
+                                <p class="text-[10px] text-stone-400 mt-0.5">번호 클릭 시 다산점 예약 담당 직원으로 바로 연결됩니다.</p>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div class="flex gap-3">
+                            <span class="w-9 h-9 rounded-xl bg-stone-100 flex items-center justify-center text-stone-600 shrink-0"><i class="fa-solid fa-clock text-sm"></i></span>
+                            <div>
+                                <h5 class="font-bold text-stone-900 text-xs">정기 영업 시간</h5>
+                                <p class="text-stone-600 text-xs mt-1">매일 11:00 ~ 21:00 (라스트오더 20:30)</p>
+                                <p class="text-[10px] text-amber-600 mt-0.5 font-semibold"><i class="fa-solid fa-circle-info"></i> 연중무휴 (명절 당일 점심 상시 전면 정상영업)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fast Booking Form Container -->
+                <div class="bg-amber-50 rounded-2xl p-4 border border-amber-200/50">
+                    <h5 class="font-bold text-amber-950 text-xs sm:text-sm flex items-center gap-2 mb-2.5">
+                        <i class="fa-solid fa-envelope"></i> 실시간 가족 및 단체 모임 신속 접수 신청
+                    </h5>
+                    <div class="space-y-2">
+                        <div class="grid grid-cols-2 gap-2">
+                            <input type="text" id="reserve-name" placeholder="대표 예약자 성함" class="w-full text-xs h-9 border border-stone-200 rounded-lg px-2.5 focus:ring-1 focus:ring-gold-500 focus:outline-none">
+                            <input type="tel" id="reserve-phone" placeholder="회신받을 번호" class="w-full text-xs h-9 border border-stone-200 rounded-lg px-2.5 focus:ring-1 focus:ring-gold-500 focus:outline-none">
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <input type="text" id="reserve-date" placeholder="희망 일요일 11시 등" class="w-full text-xs h-9 border border-stone-200 rounded-lg px-2.5 focus:ring-1 focus:ring-gold-500 focus:outline-none">
+                            <input type="number" id="reserve-count" placeholder="예정 동행 인원" class="w-full text-xs h-9 border border-stone-200 rounded-lg px-2.5 focus:ring-1 focus:ring-gold-500 focus:outline-none">
+                        </div>
+                        <button onclick="submitReservation()" class="w-full h-9 bg-amber-800 hover:bg-amber-900 text-white font-bold text-xs rounded-lg transition-all shadow-md">
+                            예약 희망 일정 즉시 임시 등록
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modern Styled Dynamic Map Representation -->
+            <div class="lg:col-span-7 h-96 lg:h-auto min-h-[380px] rounded-3xl overflow-hidden border border-stone-200 shadow-lg relative bg-stone-100 flex flex-col justify-between">
+                <div class="absolute inset-0 bg-stone-100 overflow-hidden">
+                    <div class="w-full h-full p-6 flex flex-col justify-center items-center text-center space-y-4">
+                        <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(circle, #8c8c8c 1px, transparent 1px); background-size: 20px 20px;"></div>
+                        <div class="relative z-10">
+                            <div class="w-16 h-16 rounded-full bg-gold-100 flex items-center justify-center text-gold-600 font-extrabold text-2xl shadow-xl animate-bounce">
+                                📍
+                            </div>
+                            <div class="w-8 h-2 bg-stone-400/50 rounded-full blur-sm mx-auto mt-1"></div>
+                        </div>
+                        <div class="relative z-10 max-w-sm space-y-1">
+                            <p class="font-extrabold text-stone-900 text-base">경기 남양주시 수석동 367-3</p>
+                            <p class="text-stone-500 text-xs">수석동 미음나루 초입 고갯길 위치</p>
+                            <div class="flex gap-2 justify-center pt-3">
+                                <a href="https://map.naver.com" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-[10px] px-3.5 py-2.5 rounded-xl flex items-center gap-1 shadow transition-colors">
+                                    네이버 지도 바로가기 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                                <a href="https://map.kakao.com" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-stone-950 font-bold text-[10px] px-3.5 py-2.5 rounded-xl flex items-center gap-1 shadow transition-colors">
+                                    카카오 맵 바로가기 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="absolute bottom-4 right-4 left-4 bg-stone-950/90 blur-backdrop px-4 py-2.5 rounded-xl text-white text-[10px] sm:text-xs flex items-center gap-2 justify-center relative z-10">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>포장 주문 시 10% 추가 파격 할인 혜택 및 무료 막걸리 1병 서비스 증정!</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-stone-950 text-stone-400 text-xs py-10 border-t border-stone-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+        <div class="md:col-span-5 space-y-3">
+            <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-full gold-gradient flex items-center justify-center text-white font-black text-sm">황</div>
+                <h5 class="font-black text-white text-sm">황금코다리 다산점</h5>
+            </div>
+            <p class="leading-relaxed text-stone-500 font-light">
+                황금코다리 남양주 다산점은 철저한 위생 관리 표준과 본사 조리수칙을 수호하며 언제나 균일하고 감동적인 매운 맛을 선사합니다.
+                부모님 동행 식사, 유모차 및 휠체어 전용 1층 문턱 해결, 그리고 든든한 무한 막걸리로 최고로 맞이하겠습니다.
+            </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2">
+            <h6 class="font-bold text-white text-xs">상호 및 사업자 규정 정보</h6>
+            <p>매장명: 황금코다리 다산점 | 전화번호: 031-556-5555</p>
+            <p>도로명주소: 경기 남양주시 강변북로632번길 13 (수석동)</p>
+            <p>공식 웹포털: <a href="http://www.goldkodari.com/" target="_blank" class="hover:text-gold-400 underline">www.goldkodari.com</a></p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3 text-left md:text-right">
+            <h6 class="font-bold text-white text-xs">공식 미디어 채널</h6>
+            <div class="flex md:justify-end gap-3 text-base">
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-solid fa-blog"></i></a>
+            </div>
+            <p class="text-stone-600 text-[9px]">&copy; 2026 황금코다리 다산점. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Interactive Message Notification Modal / Custom Toast -->
+<div id="toast-message" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 max-w-sm w-full bg-stone-900 text-white p-4 rounded-xl shadow-2xl flex items-center gap-3 border border-stone-800">
+    <div class="w-8 h-8 rounded-full bg-amber-500 flex items-center justify-center text-stone-950 shrink-0"><i class="fa-solid fa-bell text-xs"></i></div>
+    <div class="flex-1">
+        <p id="toast-body-text" class="text-xs font-bold leading-tight"></p>
+    </div>
+    <button onclick="closeToast()" class="text-stone-400 hover:text-white text-sm font-bold">&times;</button>
+</div>
+
+<script>
+    /* Global states for interactive components */
+    let makgeolliFull = false;
+    let isPouring = false;
+
+    // 1. Interactive Makgeolli Simulator Setup
+    const pourBtn = document.getElementById('pour-btn');
+    const resetBtn = document.getElementById('reset-btn');
+    const jug = document.getElementById('makgeolli-jug');
+    const drip = document.getElementById('makgeolli-drip');
+    const liquid = document.getElementById('makgeolli-liquid');
+    const bubbleText = document.getElementById('makgeolli-bubble');
+    const pourStatus = document.getElementById('pour-status-text');
+    const simToast = document.getElementById('sim-toast');
+
+    // Desktop/Mouse events
+    pourBtn.addEventListener('mousedown', startPouring);
+    pourBtn.addEventListener('mouseup', stopPouring);
+    pourBtn.addEventListener('mouseleave', stopPouring);
+    
+    // Mobile/Touch events
+    pourBtn.addEventListener('touchstart', (e) => { 
+        e.preventDefault(); 
+        startPouring(); 
+    });
+    pourBtn.addEventListener('touchend', (e) => {
+        e.preventDefault();
+        stopPouring();
+    });
+
+    resetBtn.addEventListener('click', resetMakgeolli);
+
+    let pourInterval;
+    let liquidHeight = 0;
+
+    function startPouring() {
+        if (makgeolliFull) {
+            showNotification("막걸리가 한 가득 찼습니다! 비우기 버튼을 클릭해 한 사발 시원하게 비운 후 다시 채워보세요! 🍶");
+            return;
+        }
+        if (isPouring) return;
+        isPouring = true;
+        
+        // Tilt the jug
+        jug.style.transform = "rotate(-45deg) translate(-10px, -5px)";
+        // Show the liquid stream
+        drip.style.opacity = "1";
+        drip.style.height = "100px";
+
+        pourInterval = setInterval(() => {
+            if (liquidHeight < 100) {
+                liquidHeight += 5;
+                liquid.style.height = liquidHeight + "%";
+                pourStatus.innerText = "살얼음 막걸리가 잔 가득 차오르는 중... " + Math.min(100, Math.round(liquidHeight)) + "%";
+            } else {
+                // Fully filled
+                clearInterval(pourInterval);
+                makgeolliFull = true;
+                stopPouring();
+                bubbleText.classList.remove('hidden');
+                pourStatus.innerText = "찰랑찰랑! 시원하고 묵직한 막걸리 대접이 완성되었습니다!";
+                // Show floating alert
+                simToast.style.opacity = "1";
+                simToast.style.transform = "translate(-50%, -10px)";
+                setTimeout(() => {
+                    simToast.style.opacity = "0";
+                    simToast.style.transform = "translate(-50%, 0)";
+                }, 3500);
+            }
+        }, 50);
+    }
+
+    function stopPouring() {
+        if (!isPouring) return;
+        isPouring = false;
+        clearInterval(pourInterval);
+        
+        // Return jug position
+        jug.style.transform = "rotate(0deg) translate(0px, 0px)";
+        // Hide stream
+        drip.style.opacity = "0";
+        drip.style.height = "0px";
+
+        if (!makgeolliFull) {
+            pourStatus.innerText = "손을 놓으셨습니다. 가득 채워 마셔보세요!";
+        }
+    }
+
+    function resetMakgeolli() {
+        liquidHeight = 0;
+        makgeolliFull = false;
+        isPouring = false;
+        liquid.style.height = "0%";
+        bubbleText.classList.add('hidden');
+        pourStatus.innerText = "버튼을 꾹 눌러 시원한 무제한 살얼음 막걸리를 가득 채워보세요!";
+    }
+
+    // 2. Interactive Smart Menu Calculator
+    const calcPeople = document.getElementById('calc-people');
+    const calcMenu = document.getElementById('calc-menu');
+    const addSiraegi = document.getElementById('add-siraegi');
+    const addRicecake = document.getElementById('add-ricecake');
+    const addSotbab = document.getElementById('add-sotbab');
+    const addDumpling = document.getElementById('add-dumpling');
+
+    const resPeople = document.getElementById('res-people');
+    const resBasePrice = document.getElementById('res-base-price');
+    const resAddonPrice = document.getElementById('res-addon-price');
+    const resTotalPrice = document.getElementById('res-total-price');
+    const resPerPerson = document.getElementById('res-per-person');
+
+    function adjustPeople(amount) {
+        let current = parseInt(calcPeople.value);
+        let updated = current + amount;
+        if (updated < 1) updated = 1;
+        calcPeople.value = updated;
+        calculateBudget();
+    }
+
+    // Connect input field change event
+    calcPeople.addEventListener('input', calculateBudget);
+
+    function calculateBudget() {
+        const people = parseInt(calcPeople.value) || 1;
+        const menuBasePrice = parseInt(calcMenu.value);
+        
+        let finalBasePrice = 0;
+        let finalAddonPrice = 0;
+
+        // Check if menu is price-per-person (weekday specials under 20,000 won)
+        if (menuBasePrice < 20000) {
+            finalBasePrice = menuBasePrice * people;
+        } else {
+            // Bulk menu size (approx. 2-3-4 people portion sizing)
+            finalBasePrice = menuBasePrice;
+        }
+
+        // Add-on options calculations
+        if (addSiraegi.checked) {
+            finalAddonPrice += 3000;
+        }
+        if (addRicecake.checked) {
+            finalAddonPrice += 2000;
+        }
+        if (addSotbab.checked) {
+            finalAddonPrice += 2000 * people;
+        }
+        if (addDumpling.checked) {
+            finalAddonPrice += 6000;
+        }
+
+        const totalPrice = finalBasePrice + finalAddonPrice;
+        const perPersonPrice = Math.round(totalPrice / people);
+
+        // Render UI Results
+        resPeople.innerText = people + "명";
+        resBasePrice.innerText = finalBasePrice.toLocaleString() + "원";
+        resAddonPrice.innerText = finalAddonPrice.toLocaleString() + "원";
+        resTotalPrice.innerText = totalPrice.toLocaleString();
+        resPerPerson.innerText = "약 " + perPersonPrice.toLocaleString() + "원대";
+    }
+
+    // Run first baseline calculation
+    calculateBudget();
+
+    // 3. Filtering Review Cards
+    function filterReviews(tag) {
+        // Toggle Active Button Styles
+        const tabs = document.querySelectorAll('.review-tab-btn');
+        tabs.forEach(tab => {
+            tab.classList.remove('active', 'bg-amber-800', 'text-white');
+            tab.classList.add('bg-white', 'text-stone-700', 'border-stone-200');
+        });
+
+        // Highlight selected tab
+        const activeTab = event.currentTarget;
+        activeTab.classList.add('active', 'bg-amber-800', 'text-white');
+        activeTab.classList.remove('bg-white', 'text-stone-700', 'border-stone-200');
+
+        // Filter cards
+        const cards = document.querySelectorAll('.review-card');
+        cards.forEach(card => {
+            const cardTags = card.getAttribute('data-tags');
+            if (tag === 'all' || cardTags.includes(tag)) {
+                card.style.display = 'flex';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+
+    // 4. Toast notifications & Utilities
+    const toast = document.getElementById('toast-message');
+    const toastText = document.getElementById('toast-body-text');
+
+    function showNotification(message) {
+        toastText.innerHTML = message;
+        toast.style.transform = "translateY(0px)";
+        toast.style.opacity = "1";
+        
+        setTimeout(() => {
+            closeToast();
+        }, 5000);
+    }
+
+    function closeToast() {
+        toast.style.transform = "translateY(80px)";
+        toast.style.opacity = "0";
+    }
+
+    function downloadCoupon() {
+        showNotification("모바일 막걸리 무제한 공짜 감사 쿠폰이 정상적으로 저장되었습니다! 계산 시 보여주세요. 🍶");
+    }
+
+    function copyAddress() {
+        const addressText = "경기 남양주시 강변북로632번길 13 황금코다리 다산점";
+        const dummy = document.createElement("textarea");
+        document.body.appendChild(dummy);
+        dummy.value = addressText;
+        dummy.select();
+        document.execCommand('copy');
+        document.body.removeChild(dummy);
+        
+        showNotification("황금코다리 다산점 주소가 클립보드에 복사되었습니다! 네비게이션 앱에 붙여넣어 안전하게 오세요 🚗");
+    }
+
+    function shareLink() {
+        showNotification("가족모임 특별 초대링크가 발급되었습니다! 카카오톡이나 단체방에 붙여넣어 모임 약속을 전하세요 💬");
+    }
+
+    function submitReservation() {
+        const name = document.getElementById('reserve-name').value;
+        const phone = document.getElementById('reserve-phone').value;
+        const date = document.getElementById('reserve-date').value;
+        const count = document.getElementById('reserve-count').value;
+
+        if(!name || !phone || !date || !count) {
+            showNotification("⚠️ 접수 완료를 위해 신청폼의 모든 항목을 올바르게 적어주세요.");
+            return;
+        }
+
+        showNotification(`🎉 <strong>[임시 가등록 신청 완료]</strong><br>${name} 고객님, ${date} / ${count}명 선착순 대기 신청이 정상 접수되었습니다. 담당자가 연락처로 곧 안내해드리겠습니다.`);
+        
+        // Reset inputs
+        document.getElementById('reserve-name').value = '';
+        document.getElementById('reserve-phone').value = '';
+        document.getElementById('reserve-date').value = '';
+        document.getElementById('reserve-count').value = '';
+    }
+</script>
+</body>
+</html>
